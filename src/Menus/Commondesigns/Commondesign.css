@@ -1,0 +1,136 @@
+
+.doboxe{
+    padding: 40px 20px;
+    margin: 15px 10px;
+    background-color: aliceblue;
+    width: 400px;
+    text-align: center;
+}
+.doboxe .icon{
+    padding: 10px;
+    font-size: 60px;
+}
+.doboxe h2{
+    font-size: 36px;
+    padding: 10px;
+}
+.doboxe p{
+    padding: 10px;
+}
+
+.box {
+    padding: 40px 20px;
+    margin: 15px 10px;
+    background-color: #fff;
+    width: 350px;
+    text-align: center;
+    border-top: 5px solid #FF6F0F;
+    border-radius: 10px;
+    position: relative;
+}
+.btn{
+    position: absolute;
+    top: 0%;
+    right: 95px;
+}
+.box h2{
+    font-size: 36px;
+    padding: 10px;
+}
+.box p {
+    padding: 10px;
+}
+.imag {
+    padding: 40px 20px;
+    margin: 15px 10px;
+    width: 350px;
+    height: 250px;
+    background-image: url(../../Assets/banner3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+}
+.first{
+    padding: 20px;
+     background-color: #f3f1f1;
+}
+.first img{
+    padding: 10px 20px;
+    width: 300px;
+}
+.first h4{
+    padding: 10px 20px;
+    color: #FF6F0F;
+}
+.teambottom{
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.testpart{
+    width: 700px;
+    display: block;
+}
+.testeam{
+    border: none;
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background-color: #FF6F0F;
+    position: relative;
+}
+
+.testeam img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    position: absolute;
+    left: 10px;
+    top: 10px;
+}
+
+.content{
+    padding: 20px;
+    margin: 5px;
+    border: none;
+    width: 500px;
+    background-color: #FF6F0F;
+    color: #fff;
+}
+
+@media (min-width:320px) and (max-width:480px) {
+.doboxe{
+    width: 95%;
+}
+.box {
+    width: 100%;
+}
+.imag {
+    width: 95%;
+}
+.first img{
+    padding: 10px 0px;
+    width: 95%;
+}
+.first h4{
+    padding: 10px 20px;
+    color: #FF6F0F;
+}
+.teambottom{
+    padding: 10px;
+    display: block;
+}
+
+.testpart{
+    width: 95%;
+}
+.content{
+    padding: 10px;
+    width: 95%;
+}
+
+
+}

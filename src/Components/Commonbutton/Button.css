@@ -1,0 +1,41 @@
+.btn1, .btn3{
+    background-color: #ff6f0f;
+    border: 1px solid #FF6F0F;
+    border-radius: 5px;
+    padding: 10px 30px;
+    margin: 0 5px;
+}
+.btn2 {
+    background-color: transparent;
+    border: 1px solid #FF6F0F;
+    border-radius: 5px;
+    padding: 10px 30px;
+    margin: 0 5px;
+}
+.btn1 a, .btn3 a{
+    color: aliceblue;
+    text-decoration: none;
+}
+
+.btn2 a {
+    color: #FF6F0F;
+    text-decoration: none;
+}
+
+
+
+
+@media (min-width: 320px) and (max-width:480px) {
+    .btn1{
+        margin: 10px 0;
+        width: 100%;
+    }
+    .btn2{
+        margin: 10px 0;
+        width: 100%;
+    }
+    .btn3{
+        margin: 10px 0;
+        width: 100%;
+    }
+}

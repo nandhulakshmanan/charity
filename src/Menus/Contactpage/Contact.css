@@ -1,0 +1,119 @@
+.herosec{
+    padding: 60px 60px;
+    background-image: url('../../Assets/banner1.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    align-items: center;
+}
+
+ h1{
+    padding: 10px;
+    font-size: 45px;
+}
+
+.middlesec{
+    padding: 60px 60px;
+    margin: 10px;
+}
+
+.mfirst{
+    padding: 20px;
+    margin: 10px 0;
+    width: 600px;
+}
+ .mfirst h4{
+    padding: 5px;
+    margin: 5px;
+    border-radius: 20px;
+    width: 150px;
+    background-color: #FFF0E6;
+    color: #FF6F0F;
+    text-align: center;
+}
+.mfirst h1{
+    padding: 15px;
+    margin: 5px;
+}
+
+.mfirst p{
+    padding: 5px;
+    margin: 5px;
+    color: #6d6c6c;
+}
+.mfirst input{
+    padding: 20px 20px;
+    margin: 10px;
+    width: 85%;
+}
+
+.mfirst textarea{
+    padding: 20px 20px;
+    margin: 10px;
+    width: 85%;
+    height: 150px;
+}
+.middlesec{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.embed-map-frame {
+  width: 600px !important;
+  height: 700px !important;
+}
+
+@media (min-width: 320px) and (max-width:480px) {
+.herosec{
+    padding: 10px 0px;
+    height: 100vh;
+}
+ h1{
+    font-size: 25px;
+}
+
+.middlesec{
+    padding: 10px;
+}
+
+.mfirst{
+    padding: 20px;
+    margin: 10px 0;
+    width: 100%;
+}
+ .mfirst h4{
+    width: 100%;
+}
+.mfirst h1{
+    padding: 15px;
+    margin: 5px;
+    font-size: 24px;
+}
+
+.mfirst p{
+    color: #6d6c6c;
+    text-align: center;
+}
+.mfirst input{
+    padding: 20px 20px;
+    margin: 10px;
+    width: 85%;
+}
+
+.mfirst textarea{
+    padding: 20px 20px;
+    margin: 10px;
+    width: 85%;
+    height: 150px;
+}
+.middlesec{
+    display: block;
+}
+
+.embed-map-frame {
+  width: 100% !important;
+  height: inherit !important;
+}
+}
